@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "kaggle-mcp": {
+      "command": "cmd",
+      "args": ["/c", "npx", "-y", "@smithery/cli@latest", "run", "@arrismo/kaggle-mcp", "--key", "a239c855-08ce-48de-ba69-ee8cb229f6ae"]
+    }
+  }
+}
